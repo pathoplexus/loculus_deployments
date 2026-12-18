@@ -1,6 +1,6 @@
 {
   "branch": "staging",
   "special_environment": "staging",
-  "head_sha": "1ad08fd07ad77f4aa18fdbf4b8a951b4b825f082",
+  "head_sha": "d5760663b35feed1dec14f7ac7dc229afe9dc753",
   "host": "staging.pathoplexus.org"
 }
